@@ -1,0 +1,4 @@
+method,impl,dataset,bundle,size_gzip_9,size_gzip_6,lossless
+gzip_raw,tool,enwik6,data/enwik6,355357,356264,true
+gzip_raw,tool,enwik7,data/enwik7,3685296,3693807,true
+gzip_raw,tool,enwik8,data/enwik8,36445248,36518329,true

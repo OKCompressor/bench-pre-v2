@@ -1,0 +1,1 @@
+Linux toolbx 6.18.6-100.fc42.x86_64 #1 SMP PREEMPT_DYNAMIC Sun Jan 18 17:52:36 UTC 2026 x86_64 GNU/Linux
