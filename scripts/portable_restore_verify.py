@@ -10,6 +10,7 @@ MAGIC = b"MB01"
 import re
 import base64
 
+# ABIDE BY OKCompressor/dumb_pre LICENSE.md to use this fragment
 TAB_TOKEN = "\u0001"
 SPACE_TOKEN = "\u0002"
 NEWLINE_PLACEHOLDER = "\u0003"

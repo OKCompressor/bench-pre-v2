@@ -138,7 +138,7 @@ So Unigram is actually “close enough” to keep as a serious baseline row.
 SentencePiece was evaluated fairly and losslessly.
 
 * It works (with bytesafe mapping).
-* It is **not competitive as a compressor** in this context.
+* It is **not competitive as a pre compressor** in this context.
 * It serves as a **tokenizer baseline**, not a compression baseline.
 * Further SP tuning is unlikely to change conclusions without fundamentally different modeling.
 

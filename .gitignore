@@ -1,6 +1,8 @@
 .venv/
 __pycache__/
 output/
+data/
+out_v2/
 out_v2/**/model.bin
 out_v2/**/tokens.u32
 out_v2/**/bundle.okb
@@ -8,3 +10,9 @@ out_v2/**/dict.txt
 out_v2/**/output.txt
 out_v2/**/reconstructed.txt
 redumb_output/
+
+*.zip
+*.gz
+
+# binary
+redumb
